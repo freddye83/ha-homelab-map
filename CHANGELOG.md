@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased
+
+### Fixes
+
+- Visual editor: when Home Assistant's form controls can't be loaded, the editor logs a warning once and the side panel says to use the code editor, instead of showing empty forms (#9).
+- Visual editor: closing the editor (or switching to the code editor) during a drag cancels the pending frames, drops the unfinished drag and stops watching the editor size; reopening it starts again (#10).
+
 ## 1.4.0
 
 ### Features
